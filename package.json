@@ -36,7 +36,7 @@
     "@vitejs/plugin-react": "^5.0.4",
     "cheerio": "1.1.2",
     "compression": "^1.8.2",
-    "editii-analytics-ts": "file:vendor/editii-analytics-ts-0.1.0-SNAPSHOT.tgz",
+    "editii-auth-ts": "file:vendor/editii-auth-ts-0.3.1-SNAPSHOT.tgz",
     "express": "^4.21.2",
     "fflate": "^0.8.3",
     "lucide-react": "^0.546.0",

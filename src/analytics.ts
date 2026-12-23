@@ -1,4 +1,4 @@
-import { startAnalytics } from "editii-analytics-ts";
+import { startAnalytics } from "editii-auth-ts/analytics";
 
 /**
  * Google Analytics (2026-12-23): Biblioteca's own web data stream in the GA4 property
