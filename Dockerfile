@@ -2,6 +2,8 @@ FROM node:24-slim AS build
 WORKDIR /app
 
 COPY package.json package-lock.json ./
+# vendored packages (editii-analytics-ts) are installed from vendor/
+COPY vendor ./vendor
 RUN npm ci
 
 COPY . .

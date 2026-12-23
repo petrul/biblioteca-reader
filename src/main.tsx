@@ -8,6 +8,7 @@ import {ensureGuestName} from './services/guestName.ts';
 import {ReadLimitModal} from './components/ReadLimitModal.tsx';
 import './fonts.ts';
 import './index.css';
+import './analytics';
 
 // The reader's own logging now also shows in the `rake run`
 // terminal (see services/logRelay.ts).
